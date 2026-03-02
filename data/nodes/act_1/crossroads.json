@@ -1,0 +1,32 @@
+{
+  "id": "act1_crossroads",
+  "title": "The Crossroads",
+  "description": "You stand at a pivotal moment. Two paths lie before you.",
+  "narrativeText": "The wind howls through the trees. To your left, a well-worn path winds through the forest, safe and predictable. To your right, a narrow trail disappears into the unknown, promising adventure but also danger.",
+  "choices": [
+    {
+      "id": "choice_safe_path",
+      "text": "Take the safe path.",
+      "consequences": [
+        { "resource": "safety", "delta": 10, "reason": "You chose the familiar path." },
+        { "resource": "freedom", "delta": -5, "reason": "Safety often comes at the cost of freedom." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_unknown_path",
+      "text": "Take the unknown path.",
+      "consequences": [
+        { "resource": "freedom", "delta": 10, "reason": "You chose the path less traveled." },
+        { "resource": "safety", "delta": -5, "reason": "The unknown is fraught with peril." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [1]
+}

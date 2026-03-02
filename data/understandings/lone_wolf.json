@@ -1,0 +1,18 @@
+{
+  "id": "understanding_lone_wolf",
+  "name": "The Lone Wolf",
+  "description": "You have found strength in solitude.",
+  "unlockConditions": [
+    {
+      "type": "resource_threshold",
+      "details": { "resource": "freedom", "threshold": 80, "operator": "gt" }
+    }
+  ],
+  "effects": [
+    {
+      "type": "mitigate_shadow",
+      "shadowId": "shadow_hermit",
+      "mitigationFactor": 0.5
+    }
+  ]
+}

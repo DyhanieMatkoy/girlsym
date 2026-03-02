@@ -1,0 +1,32 @@
+{
+  "id": "act2_windfall",
+  "title": "Unexpected Windfall",
+  "description": "You receive money unexpectedly. How do you use it?",
+  "narrativeText": "The money sits in your account, a sudden surplus. It could be a safety net for the future, or a ticket to see the world right now.",
+  "choices": [
+    {
+      "id": "choice_save_money",
+      "text": "Save it.",
+      "consequences": [
+        { "resource": "safety", "delta": 15, "reason": "You secured your future." },
+        { "resource": "freedom", "delta": -5, "reason": "You delayed gratification." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_travel",
+      "text": "Spend it on travel.",
+      "consequences": [
+        { "resource": "freedom", "delta": 15, "reason": "You expanded your horizons." },
+        { "resource": "safety", "delta": -5, "reason": "You spent your cushion." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [2]
+}

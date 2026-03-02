@@ -1,0 +1,43 @@
+{
+  "id": "act4_mentorship",
+  "title": "The Mentorship",
+  "description": "A younger colleague asks for your guidance on a critical career move. They seem lost and remind you of your younger self.",
+  "narrativeText": "They sit across from you, fidgeting with a pen. 'I don't know what to do,' they confess. In their eyes, you see the same ambition and fear you once held.",
+  "validActs": [4],
+  "choices": [
+    {
+      "id": "guide_colleague",
+      "text": "Offer guidance and mentorship.",
+      "consequences": [
+        { "resource": "love", "delta": 10, "reason": "You nurtured potential." },
+        { "resource": "worldRelationship", "delta": 10, "reason": "You gave back to your field." },
+        { "resource": "freedom", "delta": -5, "reason": "You committed your time." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "focus_self",
+      "text": "Focus on your own work.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 5, "reason": "You prioritized your own output." },
+        { "resource": "worldRelationship", "delta": -5, "reason": "You turned away a request." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "strict_advice",
+      "text": "Give tough love and strict advice.",
+      "consequences": [
+        { "resource": "safety", "delta": 10, "reason": "You enforced standards." },
+        { "resource": "love", "delta": -10, "reason": "You were harsh." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ]
+}

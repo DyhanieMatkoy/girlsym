@@ -1,0 +1,44 @@
+{
+  "id": "act4_travel_plans",
+  "title": "Travel Plans",
+  "description": "You finally have the time for a major trip you've always dreamed of. But is it the right time?",
+  "narrativeText": "The map is spread out on the table. Places you've only read about—Machu Picchu, Kyoto, the Serengeti—are now within reach. But your knees ache, and the world feels more dangerous than before.",
+  "validActs": [4],
+  "choices": [
+    {
+      "id": "go_now",
+      "text": "Go now and seize the moment.",
+      "consequences": [
+        { "resource": "freedom", "delta": 20, "reason": "You fulfilled a lifelong dream." },
+        { "resource": "selfRelationship", "delta": 10, "reason": "You proved your vitality." },
+        { "resource": "safety", "delta": -15, "reason": "Travel was exhausting." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "wait_travel",
+      "text": "Wait for a safer time.",
+      "consequences": [
+        { "resource": "safety", "delta": 10, "reason": "You avoided risk." },
+        { "resource": "freedom", "delta": -10, "reason": "The opportunity faded." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "invite_family",
+      "text": "Invite the whole family.",
+      "consequences": [
+        { "resource": "love", "delta": 15, "reason": "You created shared memories." },
+        { "resource": "worldRelationship", "delta": 10, "reason": "You strengthened bonds." },
+        { "resource": "freedom", "delta": -15, "reason": "You managed everyone's needs." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ]
+}

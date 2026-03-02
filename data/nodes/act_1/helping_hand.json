@@ -1,0 +1,32 @@
+{
+  "id": "act1_helping_hand",
+  "title": "A Helping Hand",
+  "description": "Someone offers you help. Do you accept it?",
+  "narrativeText": "You struggle with a heavy burden. A stranger approaches, offering to carry it for you. Their smile is kind, but you hesitate. Is it weakness to accept help?",
+  "choices": [
+    {
+      "id": "choice_accept_help",
+      "text": "Accept help.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 10, "reason": "You opened yourself to others." },
+        { "resource": "selfRelationship", "delta": -5, "reason": "You relied on someone else." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_refuse_help",
+      "text": "Refuse help.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 10, "reason": "You proved your self-reliance." },
+        { "resource": "worldRelationship", "delta": -5, "reason": "You pushed others away." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [1]
+}

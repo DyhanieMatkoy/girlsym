@@ -1,0 +1,32 @@
+{
+  "id": "act4_legacy",
+  "title": "Legacy",
+  "description": "How will you be remembered?",
+  "narrativeText": "You start to think about what you will leave behind. Is it monuments of stone, or memories in hearts?",
+  "choices": [
+    {
+      "id": "choice_work_legacy",
+      "text": "Through your work.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 15, "reason": "You built something lasting." },
+        { "resource": "love", "delta": -5, "reason": "You prioritized achievement over people." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_relationships_legacy",
+      "text": "Through your relationships.",
+      "consequences": [
+        { "resource": "love", "delta": 15, "reason": "You invested in people." },
+        { "resource": "worldRelationship", "delta": -5, "reason": "Your public impact was smaller." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [4]
+}

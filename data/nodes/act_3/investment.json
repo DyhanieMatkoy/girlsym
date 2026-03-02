@@ -1,0 +1,42 @@
+{
+  "id": "act3_investment",
+  "title": "The Investment",
+  "description": "A risky but potentially lucrative investment opportunity arises. It could change your financial future, or ruin it.",
+  "narrativeText": "The prospectus is glossy, promising returns that seem too good to be true. Your friend swears by it, but your gut churns with a mix of excitement and dread.",
+  "validActs": [3],
+  "choices": [
+    {
+      "id": "take_risk",
+      "text": "Take the risk and invest.",
+      "consequences": [
+        { "resource": "freedom", "delta": 15, "reason": "You bet on a brighter future." },
+        { "resource": "safety", "delta": -15, "reason": "You put your savings on the line." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "play_safe",
+      "text": "Play it safe and decline.",
+      "consequences": [
+        { "resource": "safety", "delta": 10, "reason": "You chose security." },
+        { "resource": "freedom", "delta": -5, "reason": "You missed a potential windfall." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "research",
+      "text": "Spend time researching first.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 10, "reason": "You trusted your intellect." },
+        { "resource": "love", "delta": -5, "reason": "You withdrew to study." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ]
+}

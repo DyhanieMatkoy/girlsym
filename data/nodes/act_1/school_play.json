@@ -1,0 +1,44 @@
+{
+  "id": "act1_school_play",
+  "title": "The School Play",
+  "description": "Auditions for the annual school play are coming up. Everyone is talking about it.",
+  "narrativeText": "The auditorium buzzes with excitement. The smell of dust and potential hangs in the air. A spotlight cuts through the darkness, waiting for someone to step into it.",
+  "validActs": [1],
+  "choices": [
+    {
+      "id": "audition",
+      "text": "Audition for a lead role.",
+      "consequences": [
+        { "resource": "freedom", "delta": 10, "reason": "You expressed yourself freely." },
+        { "resource": "selfRelationship", "delta": 10, "reason": "You believed in your talent." },
+        { "resource": "safety", "delta": -10, "reason": "You risked public failure." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "backstage_crew",
+      "text": "Help with the backstage crew.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 10, "reason": "You became part of a team." },
+        { "resource": "safety", "delta": 5, "reason": "You stayed out of the spotlight." },
+        { "resource": "freedom", "delta": -5, "reason": "You followed instructions." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "watch_play",
+      "text": "Just watch from the audience.",
+      "consequences": [
+        { "resource": "safety", "delta": 10, "reason": "You avoided the pressure." },
+        { "resource": "selfRelationship", "delta": -5, "reason": "You let the opportunity pass." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ]
+}

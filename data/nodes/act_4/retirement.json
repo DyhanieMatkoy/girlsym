@@ -1,0 +1,32 @@
+{
+  "id": "act4_retirement",
+  "title": "Retirement",
+  "description": "Time to step back from the grind?",
+  "narrativeText": "The daily grind has worn you down. You yearn for rest, but fear irrelevance.",
+  "choices": [
+    {
+      "id": "choice_retire",
+      "text": "Retire fully.",
+      "consequences": [
+        { "resource": "freedom", "delta": 15, "reason": "You reclaimed your time." },
+        { "resource": "worldRelationship", "delta": -5, "reason": "You stepped out of the arena." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_keep_working",
+      "text": "Keep working.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 5, "reason": "You stayed relevant." },
+        { "resource": "freedom", "delta": -10, "reason": "You remained tethered." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [4]
+}

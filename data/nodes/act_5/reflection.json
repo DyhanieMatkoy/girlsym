@@ -1,0 +1,45 @@
+{
+  "id": "act5_reflection",
+  "title": "Reflection",
+  "description": "Looking back on your life in a quiet moment, what stands out the most to you?",
+  "narrativeText": "The sun sets, painting the sky in hues of violet and gold. In the silence, memories drift like autumn leaves. Which ones do you catch?",
+  "validActs": [5],
+  "choices": [
+    {
+      "id": "reflect_relationships",
+      "text": "The people I loved.",
+      "consequences": [
+        { "resource": "love", "delta": 10, "reason": "Love was your compass." },
+        { "resource": "worldRelationship", "delta": 10, "reason": "Connection was your truth." },
+        { "resource": "selfRelationship", "delta": -5, "reason": "You defined yourself by others." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "reflect_achievements",
+      "text": "What I built and achieved.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 15, "reason": "Ambition was your fuel." },
+        { "resource": "freedom", "delta": 5, "reason": "Success brought independence." },
+        { "resource": "love", "delta": -5, "reason": "You sacrificed intimacy." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "reflect_peace",
+      "text": "The quiet moments of peace.",
+      "consequences": [
+        { "resource": "safety", "delta": 10, "reason": "Serenity was your goal." },
+        { "resource": "selfRelationship", "delta": 10, "reason": "You found peace within." },
+        { "resource": "freedom", "delta": -5, "reason": "You lived quietly." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ]
+}

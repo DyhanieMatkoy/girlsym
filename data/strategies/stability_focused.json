@@ -1,0 +1,15 @@
+{
+  "id": "strategy_stability",
+  "name": "Stability Focused",
+  "description": "A life path that values security and predictability.",
+  "initialResources": {
+    "selfRelationship": 50,
+    "worldRelationship": 50,
+    "love": 50,
+    "freedom": 30,
+    "safety": 70
+  },
+  "uniqueNodes": [],
+  "associatedShadows": ["shadow_hermit"],
+  "thematicDescription": "A solid foundation is key. You build your life on firm ground, avoiding unnecessary risks."
+}

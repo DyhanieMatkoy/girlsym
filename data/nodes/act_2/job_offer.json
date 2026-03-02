@@ -1,0 +1,34 @@
+{
+  "id": "act2_job_offer",
+  "title": "The Job Offer",
+  "description": "A lucrative but demanding job offer comes your way.",
+  "narrativeText": "The contract sits on the desk. It promises security and wealth, but demands your soul. The hours are long, the work meaningless, but the pay is undeniable.",
+  "choices": [
+    {
+      "id": "choice_accept_job",
+      "text": "Accept the job.",
+      "consequences": [
+        { "resource": "safety", "delta": 15, "reason": "You chose financial security." },
+        { "resource": "freedom", "delta": -10, "reason": "Your time is no longer your own." },
+        { "resource": "selfRelationship", "delta": -5, "reason": "You compromised your values." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_decline_job",
+      "text": "Decline and pursue passion.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 10, "reason": "You stayed true to yourself." },
+        { "resource": "freedom", "delta": 10, "reason": "You kept your independence." },
+        { "resource": "safety", "delta": -15, "reason": "The future is uncertain." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [2]
+}

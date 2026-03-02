@@ -1,0 +1,32 @@
+{
+  "id": "act4_health_scare",
+  "title": "Health Scare",
+  "description": "A reminder of mortality shakes you.",
+  "narrativeText": "The doctor's words are a cold splash of water. You are not invincible. Time is finite.",
+  "choices": [
+    {
+      "id": "choice_fight",
+      "text": "Fight it aggressively.",
+      "consequences": [
+        { "resource": "safety", "delta": 10, "reason": "You prioritized survival." },
+        { "resource": "freedom", "delta": -10, "reason": "Your life became a regimen." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_accept",
+      "text": "Accept it and live fully.",
+      "consequences": [
+        { "resource": "freedom", "delta": 10, "reason": "You refused to live in fear." },
+        { "resource": "safety", "delta": -10, "reason": "You took risks with your health." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [4]
+}

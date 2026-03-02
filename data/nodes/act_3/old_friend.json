@@ -1,0 +1,44 @@
+{
+  "id": "act3_old_friend",
+  "title": "The Old Friend",
+  "description": "An old friend from your youth reaches out unexpectedly. They seem troubled but eager to reconnect after all these years.",
+  "narrativeText": "The phone rings, displaying a number you haven't seen in a decade. A familiar voice, worn down by time, asks if you have a moment to spare.",
+  "validActs": [3],
+  "choices": [
+    {
+      "id": "meet_friend",
+      "text": "Meet them for coffee.",
+      "consequences": [
+        { "resource": "love", "delta": 10, "reason": "You reconnected with your past." },
+        { "resource": "worldRelationship", "delta": 5, "reason": "You offered a listening ear." },
+        { "resource": "freedom", "delta": -5, "reason": "You gave up your time." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "decline_friend",
+      "text": "Politely decline.",
+      "consequences": [
+        { "resource": "safety", "delta": 5, "reason": "You protected your peace." },
+        { "resource": "worldRelationship", "delta": -5, "reason": "You closed a door." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "invite_friend",
+      "text": "Invite them into your home.",
+      "consequences": [
+        { "resource": "love", "delta": 15, "reason": "You opened your heart and home." },
+        { "resource": "selfRelationship", "delta": 5, "reason": "You felt generous." },
+        { "resource": "safety", "delta": -10, "reason": "You took a risk on a stranger." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ]
+}

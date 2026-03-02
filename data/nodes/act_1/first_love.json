@@ -1,0 +1,32 @@
+{
+  "id": "act1_first_love",
+  "title": "First Love",
+  "description": "You feel a spark. Do you pursue it?",
+  "narrativeText": "Across the crowded room, your eyes meet. A jolt of electricity runs through you. It's terrifying and exhilarating all at once.",
+  "choices": [
+    {
+      "id": "choice_pursue_love",
+      "text": "Pursue it.",
+      "consequences": [
+        { "resource": "love", "delta": 10, "reason": "You opened your heart." },
+        { "resource": "freedom", "delta": -5, "reason": "Love requires compromise." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_ignore_love",
+      "text": "Ignore it.",
+      "consequences": [
+        { "resource": "freedom", "delta": 10, "reason": "You chose independence." },
+        { "resource": "love", "delta": -5, "reason": "You closed your heart." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [1]
+}

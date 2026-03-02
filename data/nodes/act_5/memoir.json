@@ -1,0 +1,32 @@
+{
+  "id": "act5_memoir",
+  "title": "The Memoir",
+  "description": "Writing your story for those who come after.",
+  "narrativeText": "The pages are blank. Do you write the comfortable lie or the jagged truth?",
+  "choices": [
+    {
+      "id": "choice_truth",
+      "text": "Tell the brutal truth.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 10, "reason": "You were honest with yourself." },
+        { "resource": "worldRelationship", "delta": -5, "reason": "You might be judged." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_comfort",
+      "text": "Tell a comforting story.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 10, "reason": "You offered hope." },
+        { "resource": "selfRelationship", "delta": -5, "reason": "You hid your scars." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [5]
+}

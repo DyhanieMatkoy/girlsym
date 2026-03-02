@@ -1,0 +1,33 @@
+{
+  "id": "act2_public_speaking",
+  "title": "Public Speaking",
+  "description": "You have to give a speech. Do you speak from the heart or stick to the script?",
+  "narrativeText": "The crowd waits, expectant. The script in your hand is safe, approved, bland. But your heart pounds with a truth that demands to be spoken.",
+  "choices": [
+    {
+      "id": "choice_speak_heart",
+      "text": "Speak from the heart.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 10, "reason": "You spoke your truth." },
+        { "resource": "worldRelationship", "delta": 10, "reason": "You connected authentically." },
+        { "resource": "safety", "delta": -10, "reason": "You made yourself vulnerable." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_stick_script",
+      "text": "Stick to the script.",
+      "consequences": [
+        { "resource": "safety", "delta": 10, "reason": "You avoided risk." },
+        { "resource": "selfRelationship", "delta": -5, "reason": "You silenced your voice." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [2]
+}

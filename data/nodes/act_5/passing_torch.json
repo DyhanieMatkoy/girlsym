@@ -1,0 +1,42 @@
+{
+  "id": "act5_passing_torch",
+  "title": "Passing the Torch",
+  "description": "You have a cherished item or responsibility that has defined you. Who should receive it now?",
+  "narrativeText": "It sits in your hands, heavy with history. It's time to let go, but to whom? The choice feels like a final statement of your values.",
+  "validActs": [5],
+  "choices": [
+    {
+      "id": "give_family",
+      "text": "Give it to a loved one.",
+      "consequences": [
+        { "resource": "love", "delta": 15, "reason": "You strengthened family ties." },
+        { "resource": "selfRelationship", "delta": -5, "reason": "You gave up a piece of yourself." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "donate_community",
+      "text": "Donate it to the community.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 15, "reason": "You left a public legacy." },
+        { "resource": "love", "delta": -5, "reason": "You prioritized the collective." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "keep_item",
+      "text": "Hold onto it a little longer.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 10, "reason": "You weren't ready to let go." },
+        { "resource": "worldRelationship", "delta": -10, "reason": "You hoarded the past." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ]
+}

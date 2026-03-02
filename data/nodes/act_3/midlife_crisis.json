@@ -1,0 +1,34 @@
+{
+  "id": "act3_midlife_crisis",
+  "title": "Midlife Crisis",
+  "description": "You question your life choices. Is this all there is?",
+  "narrativeText": "You wake up one morning and nothing feels right. The life you've built feels like a cage, or perhaps a hollow shell.",
+  "choices": [
+    {
+      "id": "choice_reinvent",
+      "text": "Reinvent yourself.",
+      "consequences": [
+        { "resource": "freedom", "delta": 15, "reason": "You broke free." },
+        { "resource": "safety", "delta": -10, "reason": "You abandoned stability." },
+        { "resource": "selfRelationship", "delta": -5, "reason": "You don't know who you are yet." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_double_down",
+      "text": "Double down.",
+      "consequences": [
+        { "resource": "safety", "delta": 10, "reason": "You stuck to the plan." },
+        { "resource": "selfRelationship", "delta": 5, "reason": "You accepted your choices." },
+        { "resource": "freedom", "delta": -10, "reason": "You accepted your constraints." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [3]
+}

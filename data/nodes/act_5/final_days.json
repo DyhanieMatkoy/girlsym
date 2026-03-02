@@ -1,0 +1,30 @@
+{
+  "id": "act5_final_days",
+  "title": "The Final Days",
+  "description": "The end is near. How do you spend your remaining time?",
+  "narrativeText": "The light is fading. The world grows quiet. What matters most in these final moments?",
+  "choices": [
+    {
+      "id": "choice_loved_ones",
+      "text": "Surround yourself with loved ones.",
+      "consequences": [
+        { "resource": "love", "delta": 20, "reason": "Love is all that remains." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_solitary",
+      "text": "Solitary reflection.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 20, "reason": "You found peace within." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [5]
+}

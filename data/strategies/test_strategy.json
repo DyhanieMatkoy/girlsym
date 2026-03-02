@@ -1,0 +1,15 @@
+{
+  "id": "test_strategy",
+  "name": "Test Strategy",
+  "description": "A test strategy for unit testing",
+  "initialResources": {
+    "selfRelationship": 50,
+    "worldRelationship": 50,
+    "love": 50,
+    "freedom": 50,
+    "safety": 50
+  },
+  "uniqueNodes": [],
+  "associatedShadows": [],
+  "thematicDescription": "Balanced test strategy"
+}

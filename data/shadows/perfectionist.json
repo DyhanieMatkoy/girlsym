@@ -1,0 +1,23 @@
+{
+  "id": "shadow_perfectionist",
+  "name": "The Perfectionist",
+  "description": "The drive for balance has become rigid control. You fear imperfection.",
+  "strategyId": "strategy_balanced",
+  "triggerConditions": [
+    {
+      "type": "imbalance",
+      "highResources": ["selfRelationship"],
+      "lowResources": ["freedom"],
+      "threshold": 30
+    }
+  ],
+  "effects": [
+    {
+      "type": "modify_consequences",
+      "targetChoices": "all",
+      "additionalConsequences": [
+        { "resource": "freedom", "delta": -5, "reason": "Control restricts freedom." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "act3_parent_care",
+  "title": "Aging Parents",
+  "description": "Your parents need care. How do you handle this responsibility?",
+  "narrativeText": "The roles have reversed. Those who cared for you now need your care. It is a heavy burden, but one born of love.",
+  "choices": [
+    {
+      "id": "choice_care_self",
+      "text": "Care for them yourself.",
+      "consequences": [
+        { "resource": "love", "delta": 15, "reason": "You gave your time and heart." },
+        { "resource": "freedom", "delta": -10, "reason": "You are bound by duty." },
+        { "resource": "safety", "delta": -5, "reason": "It takes a financial toll." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_hire_help",
+      "text": "Hire help.",
+      "consequences": [
+        { "resource": "safety", "delta": 5, "reason": "You ensured professional care." },
+        { "resource": "freedom", "delta": 5, "reason": "You kept your independence." },
+        { "resource": "love", "delta": -10, "reason": "You feel a pang of guilt." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [3]
+}

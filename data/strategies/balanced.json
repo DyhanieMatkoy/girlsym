@@ -1,0 +1,15 @@
+{
+  "id": "strategy_balanced",
+  "name": "Balanced Life",
+  "description": "A life path that seeks harmony in all things.",
+  "initialResources": {
+    "selfRelationship": 50,
+    "worldRelationship": 50,
+    "love": 50,
+    "freedom": 50,
+    "safety": 50
+  },
+  "uniqueNodes": [],
+  "associatedShadows": ["shadow_perfectionist"],
+  "thematicDescription": "You strive to maintain equilibrium, carefully weighing each decision."
+}

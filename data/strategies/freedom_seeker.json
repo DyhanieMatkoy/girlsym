@@ -1,0 +1,15 @@
+{
+  "id": "strategy_freedom",
+  "name": "Freedom Seeker",
+  "description": "A life path that prioritizes independence above all else.",
+  "initialResources": {
+    "selfRelationship": 50,
+    "worldRelationship": 50,
+    "love": 50,
+    "freedom": 70,
+    "safety": 30
+  },
+  "uniqueNodes": [],
+  "associatedShadows": ["shadow_reckless"],
+  "thematicDescription": "Chains are meant to be broken. You follow your own path, regardless of the risks."
+}

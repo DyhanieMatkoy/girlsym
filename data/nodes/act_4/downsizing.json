@@ -1,0 +1,43 @@
+{
+  "id": "act4_downsizing",
+  "title": "Downsizing",
+  "description": "The house feels too big now. Memories echo in the empty rooms. Should you move to a smaller, more manageable place?",
+  "narrativeText": "You walk through the hallway, your footsteps echoing. The spare rooms gather dust. It's a museum of your past, beautiful but lonely.",
+  "validActs": [4],
+  "choices": [
+    {
+      "id": "move_smaller",
+      "text": "Move to a smaller place.",
+      "consequences": [
+        { "resource": "freedom", "delta": 15, "reason": "You shed the weight of the past." },
+        { "resource": "safety", "delta": 10, "reason": "You secured your finances." },
+        { "resource": "love", "delta": -10, "reason": "You left behind memories." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "stay_home",
+      "text": "Stay in the family home.",
+      "consequences": [
+        { "resource": "love", "delta": 15, "reason": "You held onto your history." },
+        { "resource": "freedom", "delta": -10, "reason": "Maintenance became a burden." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "renovate",
+      "text": "Renovate for your new needs.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 10, "reason": "You adapted your environment." },
+        { "resource": "safety", "delta": -10, "reason": "Construction was costly." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ]
+}

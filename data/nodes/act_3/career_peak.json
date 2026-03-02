@@ -1,0 +1,32 @@
+{
+  "id": "act3_career_peak",
+  "title": "Career Peak",
+  "description": "You reach the top of your field. What do you do with your influence?",
+  "narrativeText": "You have arrived. The view from the top is magnificent, but lonely. Everyone wants a piece of you.",
+  "choices": [
+    {
+      "id": "choice_mentor",
+      "text": "Mentor others.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 15, "reason": "You gave back to the community." },
+        { "resource": "selfRelationship", "delta": -5, "reason": "You sacrificed your own time." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_enjoy",
+      "text": "Enjoy the view.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 10, "reason": "You celebrated your success." },
+        { "resource": "worldRelationship", "delta": -5, "reason": "You focused on yourself." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [3]
+}

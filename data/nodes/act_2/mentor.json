@@ -1,0 +1,32 @@
+{
+  "id": "act2_mentor",
+  "title": "The Mentor",
+  "description": "Someone offers to mentor you. Do you accept?",
+  "narrativeText": "They have experience, wisdom, and connections. They offer to guide you, to shape you. But their path is not necessarily yours.",
+  "choices": [
+    {
+      "id": "choice_accept_guidance",
+      "text": "Accept guidance.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 10, "reason": "You learned from others." },
+        { "resource": "freedom", "delta": -5, "reason": "You followed another's lead." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_learn_own",
+      "text": "Learn on your own.",
+      "consequences": [
+        { "resource": "freedom", "delta": 10, "reason": "You forged your own path." },
+        { "resource": "worldRelationship", "delta": -5, "reason": "You rejected wisdom." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [2]
+}

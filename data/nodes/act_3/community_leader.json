@@ -1,0 +1,44 @@
+{
+  "id": "act3_community_leader",
+  "title": "Community Leader",
+  "description": "You are asked to take a leadership role in a local community project that is struggling.",
+  "narrativeText": "The community center is in disrepair. A group of neighbors looks to you with hopeful eyes, believing you have the vision to turn things around.",
+  "validActs": [3],
+  "choices": [
+    {
+      "id": "accept_role",
+      "text": "Accept the leadership role.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 15, "reason": "You stepped up to lead." },
+        { "resource": "selfRelationship", "delta": 5, "reason": "You proved your capability." },
+        { "resource": "freedom", "delta": -10, "reason": "You accepted responsibility." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "decline_role",
+      "text": "Decline to focus on yourself.",
+      "consequences": [
+        { "resource": "freedom", "delta": 10, "reason": "You protected your time." },
+        { "resource": "worldRelationship", "delta": -10, "reason": "You disappointed the community." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "support_afar",
+      "text": "Support from afar with resources.",
+      "consequences": [
+        { "resource": "safety", "delta": 5, "reason": "You kept your distance." },
+        { "resource": "worldRelationship", "delta": 5, "reason": "You contributed without leading." },
+        { "resource": "love", "delta": -5, "reason": "You offered money instead of time." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ]
+}

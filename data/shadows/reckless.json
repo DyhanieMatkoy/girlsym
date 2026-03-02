@@ -1,0 +1,21 @@
+{
+  "id": "shadow_reckless",
+  "name": "The Reckless",
+  "description": "Freedom without limits is chaos. You are burning bridges.",
+  "strategyId": "strategy_freedom",
+  "triggerConditions": [
+    {
+      "type": "imbalance",
+      "highResources": ["freedom"],
+      "lowResources": ["safety"],
+      "threshold": 30
+    }
+  ],
+  "effects": [
+    {
+      "type": "add_risk",
+      "riskDescription": "Your choices are dangerous.",
+      "consequenceMultiplier": 2.0
+    }
+  ]
+}

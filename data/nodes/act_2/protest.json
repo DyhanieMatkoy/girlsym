@@ -1,0 +1,33 @@
+{
+  "id": "act2_protest",
+  "title": "The Protest",
+  "description": "A cause you believe in is gathering support. Do you join?",
+  "narrativeText": "The streets are filled with chanting voices. They fight for justice, for change. But the police are gathering, and tension is thick in the air.",
+  "choices": [
+    {
+      "id": "choice_join_protest",
+      "text": "Join the protest.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 10, "reason": "You stood with others." },
+        { "resource": "freedom", "delta": 10, "reason": "You exercised your rights." },
+        { "resource": "safety", "delta": -10, "reason": "You put yourself in harm's way." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_stay_home",
+      "text": "Stay home.",
+      "consequences": [
+        { "resource": "safety", "delta": 10, "reason": "You stayed safe." },
+        { "resource": "worldRelationship", "delta": -5, "reason": "You ignored the call." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [2]
+}

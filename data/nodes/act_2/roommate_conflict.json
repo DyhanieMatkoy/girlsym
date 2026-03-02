@@ -1,0 +1,44 @@
+{
+  "id": "act2_roommate_conflict",
+  "title": "Roommate Conflict",
+  "description": "Your roommate is messy and loud. It's affecting your sleep and your work performance.",
+  "narrativeText": "Dishes pile up in the sink like a ceramic mountain. Music thumps through the thin walls at 2 AM. You stare at the ceiling, exhaustion seeping into your bones.",
+  "validActs": [2],
+  "choices": [
+    {
+      "id": "confront_roommate",
+      "text": "Confront them directly.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 10, "reason": "You stood up for your needs." },
+        { "resource": "freedom", "delta": 10, "reason": "You reclaimed your space." },
+        { "resource": "worldRelationship", "delta": -10, "reason": "The atmosphere became tense." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "move_out",
+      "text": "Find a new place to live.",
+      "consequences": [
+        { "resource": "freedom", "delta": 15, "reason": "You chose independence." },
+        { "resource": "safety", "delta": -15, "reason": "Moving is unstable and costly." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "compromise_chores",
+      "text": "Suggest a compromise and chore chart.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 10, "reason": "You practiced diplomacy." },
+        { "resource": "safety", "delta": 5, "reason": "Order was restored." },
+        { "resource": "freedom", "delta": -5, "reason": "You accepted constraints." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ]
+}

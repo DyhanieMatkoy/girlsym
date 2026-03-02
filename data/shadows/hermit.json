@@ -1,0 +1,23 @@
+{
+  "id": "shadow_hermit",
+  "name": "The Hermit",
+  "description": "Safety has become isolation. Your world shrinks.",
+  "strategyId": "strategy_stability",
+  "triggerConditions": [
+    {
+      "type": "imbalance",
+      "highResources": ["safety"],
+      "lowResources": ["worldRelationship"],
+      "threshold": 30
+    }
+  ],
+  "effects": [
+    {
+      "type": "modify_consequences",
+      "targetChoices": "all",
+      "additionalConsequences": [
+        { "resource": "worldRelationship", "delta": -5, "reason": "Isolation deepens." }
+      ]
+    }
+  ]
+}

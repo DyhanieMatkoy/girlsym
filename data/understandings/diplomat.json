@@ -1,0 +1,18 @@
+{
+  "id": "understanding_diplomat",
+  "name": "The Diplomat",
+  "description": "You understand the power of connection.",
+  "unlockConditions": [
+    {
+      "type": "resource_threshold",
+      "details": { "resource": "worldRelationship", "threshold": 80, "operator": "gt" }
+    }
+  ],
+  "effects": [
+    {
+      "type": "mitigate_shadow",
+      "shadowId": "shadow_perfectionist",
+      "mitigationFactor": 0.5
+    }
+  ]
+}

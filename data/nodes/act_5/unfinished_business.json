@@ -1,0 +1,43 @@
+{
+  "id": "act5_unfinished_business",
+  "title": "Unfinished Business",
+  "description": "A long-standing conflict resurfaces. It's your last chance to resolve it properly.",
+  "narrativeText": "The old wound throbs. Words left unsaid hang in the air between you and them. Time is running out. Do you heal it or leave it be?",
+  "validActs": [5],
+  "choices": [
+    {
+      "id": "forgive_conflict",
+      "text": "Forgive and let go.",
+      "consequences": [
+        { "resource": "love", "delta": 15, "reason": "You chose grace." },
+        { "resource": "freedom", "delta": 10, "reason": "You released the burden." },
+        { "resource": "selfRelationship", "delta": -10, "reason": "You swallowed your pride." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "confront_conflict",
+      "text": "Confront it one last time.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 15, "reason": "You stood your ground." },
+        { "resource": "love", "delta": -15, "reason": "The bridge burned." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "ignore_conflict",
+      "text": "Ignore it, it doesn't matter.",
+      "consequences": [
+        { "resource": "safety", "delta": 10, "reason": "You avoided the pain." },
+        { "resource": "worldRelationship", "delta": -10, "reason": "The issue remained unresolved." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ]
+}

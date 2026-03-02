@@ -1,0 +1,18 @@
+{
+  "id": "understanding_visionary",
+  "name": "The Visionary",
+  "description": "You see what others cannot.",
+  "unlockConditions": [
+    {
+      "type": "resource_threshold",
+      "details": { "resource": "selfRelationship", "threshold": 80, "operator": "gt" }
+    }
+  ],
+  "effects": [
+    {
+      "type": "mitigate_shadow",
+      "shadowId": "shadow_reckless",
+      "mitigationFactor": 0.5
+    }
+  ]
+}

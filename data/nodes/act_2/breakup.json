@@ -1,0 +1,32 @@
+{
+  "id": "act2_breakup",
+  "title": "The Breakup",
+  "description": "A relationship is ending. How do you handle it?",
+  "narrativeText": "The words hang in the air, heavy and final. It's over. Every instinct screams at you to fight, to beg, to hold on.",
+  "choices": [
+    {
+      "id": "choice_cling",
+      "text": "Cling to it.",
+      "consequences": [
+        { "resource": "love", "delta": 5, "reason": "You fought for love." },
+        { "resource": "selfRelationship", "delta": -10, "reason": "You lost your dignity." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_let_go",
+      "text": "Let go with grace.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 10, "reason": "You respected yourself." },
+        { "resource": "love", "delta": -10, "reason": "You accepted the end." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [2]
+}

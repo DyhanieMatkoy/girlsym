@@ -1,0 +1,44 @@
+{
+  "id": "act1_lost_item",
+  "title": "The Lost Item",
+  "description": "You realize you've lost a valuable item that belongs to your parents. Panic sets in.",
+  "narrativeText": "Your stomach drops. The family heirloom—a silver watch—is gone. You retrace your steps, heart pounding against your ribs, but it's nowhere to be found.",
+  "validActs": [1],
+  "choices": [
+    {
+      "id": "confess_loss",
+      "text": "Confess immediately.",
+      "consequences": [
+        { "resource": "love", "delta": 10, "reason": "Honesty strengthened your bond." },
+        { "resource": "selfRelationship", "delta": 5, "reason": "You faced your mistake." },
+        { "resource": "safety", "delta": -10, "reason": "You faced the consequences." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "hide_loss",
+      "text": "Hide it and hope they don't notice.",
+      "consequences": [
+        { "resource": "safety", "delta": 5, "reason": "You avoided immediate trouble." },
+        { "resource": "love", "delta": -10, "reason": "Guilt created a barrier." },
+        { "resource": "selfRelationship", "delta": -5, "reason": "You carried a secret burden." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "replace_item",
+      "text": "Try to replace it secretly.",
+      "consequences": [
+        { "resource": "freedom", "delta": 10, "reason": "You solved it yourself." },
+        { "resource": "safety", "delta": -15, "reason": "You risked getting caught in a lie." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ]
+}

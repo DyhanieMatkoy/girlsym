@@ -1,0 +1,32 @@
+{
+  "id": "act5_acceptance",
+  "title": "Acceptance",
+  "description": "Making peace with your life.",
+  "narrativeText": "Looking back, do you see a tapestry of mistakes or a masterpiece of experience?",
+  "choices": [
+    {
+      "id": "choice_no_regrets",
+      "text": "I have no regrets.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 15, "reason": "You accepted your journey." },
+        { "resource": "freedom", "delta": 5, "reason": "You released the past." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_wish_more",
+      "text": "I wish I had done more.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 10, "reason": "You still care about your impact." },
+        { "resource": "selfRelationship", "delta": -10, "reason": "You are hard on yourself." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [5]
+}

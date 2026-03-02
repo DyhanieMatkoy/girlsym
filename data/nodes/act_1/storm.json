@@ -1,0 +1,32 @@
+{
+  "id": "act1_storm",
+  "title": "The Storm",
+  "description": "A storm rages outside. Do you seek shelter or embrace it?",
+  "narrativeText": "Lightning splits the sky. Thunder shakes the ground. The raw power of nature is terrifying, yet strangely alluring.",
+  "choices": [
+    {
+      "id": "choice_seek_shelter",
+      "text": "Seek shelter.",
+      "consequences": [
+        { "resource": "safety", "delta": 10, "reason": "You chose protection." },
+        { "resource": "freedom", "delta": -5, "reason": "You are confined by walls." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_embrace_storm",
+      "text": "Embrace the storm.",
+      "consequences": [
+        { "resource": "freedom", "delta": 10, "reason": "You felt the wildness of nature." },
+        { "resource": "safety", "delta": -5, "reason": "You exposed yourself to danger." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [1]
+}

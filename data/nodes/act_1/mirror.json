@@ -1,0 +1,32 @@
+{
+  "id": "act1_mirror",
+  "title": "The Mirror",
+  "description": "You look at yourself in the mirror. What do you see?",
+  "narrativeText": "The glass reflects your image, but also something deeper. In your eyes, you see the choices you've made and the person you are becoming.",
+  "choices": [
+    {
+      "id": "choice_see_potential",
+      "text": "I see potential.",
+      "consequences": [
+        { "resource": "selfRelationship", "delta": 10, "reason": "You believe in your own growth." },
+        { "resource": "safety", "delta": -5, "reason": "Growth requires stepping out of your comfort zone." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "choice_see_expectations",
+      "text": "I see what others expect.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 10, "reason": "You align with social norms." },
+        { "resource": "selfRelationship", "delta": -5, "reason": "You lose a piece of yourself." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ],
+  "availabilityConditions": [],
+  "validActs": [1]
+}

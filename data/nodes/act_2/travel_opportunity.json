@@ -1,0 +1,44 @@
+{
+  "id": "act2_travel_opportunity",
+  "title": "Travel Opportunity",
+  "description": "A chance to travel abroad for a few months with friends arises. It's expensive but exciting.",
+  "narrativeText": "The brochure shows turquoise waters and ancient ruins. Your friends are buzzing with plans, booking flights, packing bags. Your bank account, however, whispers caution.",
+  "validActs": [2],
+  "choices": [
+    {
+      "id": "go_travel",
+      "text": "Go and experience the world.",
+      "consequences": [
+        { "resource": "freedom", "delta": 20, "reason": "You expanded your horizons." },
+        { "resource": "worldRelationship", "delta": 10, "reason": "You bonded with friends." },
+        { "resource": "safety", "delta": -20, "reason": "You depleted your savings." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "stay_work",
+      "text": "Stay and focus on your career.",
+      "consequences": [
+        { "resource": "safety", "delta": 10, "reason": "You built financial security." },
+        { "resource": "selfRelationship", "delta": 10, "reason": "You prioritized your goals." },
+        { "resource": "freedom", "delta": -10, "reason": "You missed out on adventure." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    },
+    {
+      "id": "short_trip",
+      "text": "Compromise with a short one-week trip.",
+      "consequences": [
+        { "resource": "worldRelationship", "delta": 10, "reason": "You maintained connections." },
+        { "resource": "safety", "delta": -5, "reason": "You spent moderately." }
+      ],
+      "availabilityConditions": [],
+      "unlocksNodes": [],
+      "requiresUnderstandings": []
+    }
+  ]
+}

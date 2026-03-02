@@ -1,0 +1,18 @@
+{
+  "id": "understanding_survivor",
+  "name": "The Survivor",
+  "description": "You have faced hardship and persevered.",
+  "unlockConditions": [
+    {
+      "type": "resource_threshold",
+      "details": { "resource": "safety", "threshold": 20, "operator": "lt" }
+    }
+  ],
+  "effects": [
+    {
+      "type": "mitigate_shadow",
+      "shadowId": "shadow_hermit",
+      "mitigationFactor": 0.5
+    }
+  ]
+}
